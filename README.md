@@ -4,10 +4,20 @@
 
 # Splunk Boss of the SOC v1 — Investigation Writeups
 
-[![Splunk](https://img.shields.io/badge/SIEM-Splunk-65A637?logo=splunk\&logoColor=white)](https://www.splunk.com/)
-[![Dataset](https://img.shields.io/badge/Dataset-BOTS%20v1-2F6F9F)](#)
-[![Scenarios](https://img.shields.io/badge/Scenarios-2-success)](#)
-[![Questions](https://img.shields.io/badge/Questions-29-informational)](#)
+<p align="center">
+  <a href="https://www.splunk.com/">
+    <img src="https://img.shields.io/badge/SIEM-Splunk-65A637?logo=splunk&logoColor=white" alt="SIEM Splunk">
+  </a>
+  <a href="#">
+    <img src="https://img.shields.io/badge/Dataset-BOTS%20v1-2F6F9F" alt="Dataset BOTS v1">
+  </a>
+  <a href="#">
+    <img src="https://img.shields.io/badge/Scenarios-2-success" alt="2 Scenarios">
+  </a>
+  <a href="#">
+    <img src="https://img.shields.io/badge/Questions-29-informational" alt="29 Questions">
+  </a>
+</p>
 
 This repository documents my investigations of **Splunk Boss of the SOC version 1 (2015)**.
 
