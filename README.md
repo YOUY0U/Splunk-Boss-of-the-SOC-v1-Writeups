@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="assets/boss-of-the-soc-logo.png" alt="Boss of the SOC 2016 logo" width="320">
+  <img src="assets/boss-of-the-soc-logo.png" alt="Boss of the SOC 2016 logo" width="520">
 </p>
 
 # Splunk Boss of the SOC v1 — Investigation Writeups
 
-[![Splunk](https://img.shields.io/badge/SIEM-Splunk-65A637?logo=splunk&logoColor=white)](https://www.splunk.com/)
+[![Splunk](https://img.shields.io/badge/SIEM-Splunk-65A637?logo=splunk\&logoColor=white)](https://www.splunk.com/)
 [![Dataset](https://img.shields.io/badge/Dataset-BOTS%20v1-2F6F9F)](#)
 [![Scenarios](https://img.shields.io/badge/Scenarios-2-success)](#)
 [![Questions](https://img.shields.io/badge/Questions-29-informational)](#)
@@ -20,45 +20,39 @@ It covers two incidents:
 
 ## Contents
 
-| Scenario | Focus | Questions | Writeup |
-|---|---|---:|---|
-| 1 | Web scanning, brute force, malware upload, and OSINT | 17 | [Read Scenario 1](docs/scenario-1-web-defacement.md) |
-| 2 | Cerber ransomware, Sysmon, Suricata, DNS, and SMB | 12 | [Read Scenario 2](docs/scenario-2-ransomware.md) |
+| Scenario | Focus                                                | Questions | Writeup                                              |
+| -------- | ---------------------------------------------------- | --------: | ---------------------------------------------------- |
+| 1        | Web scanning, brute force, malware upload, and OSINT |        17 | [Read Scenario 1](docs/scenario-1-web-defacement.md) |
+| 2        | Cerber ransomware, Sysmon, Suricata, DNS, and SMB    |        12 | [Read Scenario 2](docs/scenario-2-ransomware.md)     |
 
 Additional resources:
 
-- [Incident timelines and indicators of compromise](docs/incident-summary.md)
-- [MITRE ATT&CK mapping](docs/mitre-attack-mapping.md)
-- [Local repository preview](preview/repository-preview.html)
+* [Incident timelines and indicators of compromise](docs/incident-summary.md)
+* [MITRE ATT&CK mapping](docs/mitre-attack-mapping.md)
 
 ## Skills Demonstrated
 
-- Analysis of HTTP, DNS, SMB, Suricata, FortiGate, and Sysmon logs.
-- Field extraction with `rex`.
-- Aggregation with `stats`, `values`, `dc`, `avg`, and `count`.
-- Timeline reconstruction with `_time`, `sort`, `transaction`, and `convert`.
-- Investigation pivots across IP addresses, domains, URLs, processes, and hashes.
-- OSINT enrichment with VirusTotal and hexadecimal decoding with CyberChef.
+* Analysis of HTTP, DNS, SMB, Suricata, FortiGate, and Sysmon logs.
+* Field extraction with `rex`.
+* Aggregation with `stats`, `values`, `dc`, `avg`, and `count`.
+* Timeline reconstruction with `_time`, `sort`, `transaction`, and `convert`.
+* Investigation pivots across IP addresses, domains, URLs, processes, and hashes.
+* OSINT enrichment with VirusTotal and hexadecimal decoding with CyberChef.
 
 ## Repository Structure
 
 ```text
 splunk-boss-of-the-soc-v1/
 ├── README.md
-├── PREVIEW.md
 ├── assets/
 │   ├── boss-of-the-soc-logo.png
 │   ├── scenario-1/          # Splunk, VirusTotal, and CyberChef screenshots
 │   └── scenario-2/          # Splunk screenshots for the Cerber scenario
-├── docs/
-│   ├── scenario-1-web-defacement.md
-│   ├── scenario-2-ransomware.md
-│   ├── incident-summary.md
-│   └── mitre-attack-mapping.md
-├── preview/
-│   └── repository-preview.html
-├── preview-local.bat
-└── preview-local.sh
+└── docs/
+    ├── scenario-1-web-defacement.md
+    ├── scenario-2-ransomware.md
+    ├── incident-summary.md
+    └── mitre-attack-mapping.md
 ```
 
 ## Environment
